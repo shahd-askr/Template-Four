@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <!--Font Awesome Library-->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!--Render All Elements Normally-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!--Frame Work CSS File-->
+    <link rel="stylesheet" href="css/framework.css">
+    <!--Style CSS File-->
+    <link rel="stylesheet" href="css/style.css">
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Jomhuria&family=Open+Sans:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+        <div class="profile-page flex">
+        <!--Start Sidebar-->
+        <div class="sidebar bg-white p-20" >
+            <h3 class="relative txt-c mt-0 m-20">Shahd</h3>
+            <ul> 
+
+                <li>
+                    <a class="active flex align-center p-10 fs-14 c-black rad-6" href="index.html">
+                        <i class="fa-solid fa-chart-bar fa-fw"></i>
+                        <span class="hide-mobile">Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span class="hide-mobile">Settings</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="projects.html">
+                       <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span class="hide-mobile">Projects</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span class="hide-mobile">Courses</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="friends.html">
+                        <i class="fa-solid fa-children fa-fw"></i>
+                        <span class="hide-mobile">Friends</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="files.html">
+                      <i class="fa-regular fa-file fa-fw"></i>
+                        <span class="hide-mobile">Files</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="flex align-center p-10 fs-14 c-black rad-6" href="plans.html">
+                       <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span class="hide-mobile">Plans</span>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+        <!--End SideBar-->
+
+        <div class="content w-full hidden relative">
+            <!--Start Head-->
+            <div class="head bg-white p-15 between-flex">
+
+
+                <div class="search relative ">
+                        <input class="fs-14 p-10 rad-10 border" type="search" placeholder="Type A Keyword">
+                </div>
+
+                <div class="icons flex align-center">
+                    <span class="notification relative">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </span>
+                    <img class="rad-50" src="images/avatar.jpg" alt="">
+                </div>
+
+            </div>
+            <!--End Head-->
+
+            <h1 class="relative">Profile</h1>
+                <div class="boxs m-20">
+
+                    <!--Start Overview-->
+                    <div class="overview rad-10 bg-white flex align-center">
+
+                        <div class="avatar-box txt-c p-20">
+                            <img src="images/avatar.jpg" alt="" class="mb-10 rad-50">
+                            <h3>Shahd Askr</h3>
+                            <p class="c-grey mt-10 fs-14">Level 20</p>
+                            <div class="level rad-6 bg-eee relative">
+                                <span style="width: 60%;" class="rad-6"></span>
+                            </div>
+
+                            <div class="rating mt-10 mb-10">
+                                <i class="fa-solid fa-star c-orange fs-13"></i>
+                                <i class="fa-solid fa-star c-orange fs-13"></i>
+                                <i class="fa-solid fa-star c-orange fs-13"></i>
+                                <i class="fa-solid fa-star c-orange fs-13"></i>
+                                <i class="fa-solid fa-star c-orange fs-13"></i>
+                            </div>
+                            <p class="c-grey fs-13">550 Rating</p>
+                        </div>
+
+                        <div class="info-box w-full txt-c">
+                            <!--Start Information Row-->
+                            <div class="box p-20 flex align-center">
+                                <h4 class="c-grey fs-15 w-full">General Information</h4>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Full Name</span>
+                                    <span>Shahd Mohamed</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Gender: </span>
+                                    <span>Female</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Country: </span>
+                                    <span>Egypt</span>
+                                </div>
+
+
+                                 <div class="fs-14">
+                                     <label>
+                                    <input class="toggle-checkbox" type="checkbox" checked />
+                                        <div class="toggle-switch"></div>
+                                </label>
+                                 </div>
+                            </div>
+                            <!--End Information Row-->
+
+                             <!--Start Information Row-->
+                            <div class="box p-20 flex align-center">
+                                <h4 class="c-grey fs-15 w-full">Personal Information</h4>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Email: </span>
+                                    <span>o@nn.sa</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Phone: </span>
+                                    <span> 019123456789</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Date Of Birth: </span>
+                                    <span>5/12/2006</span>
+                                </div>
+
+
+                                 <div class="fs-14">
+                                     <label>
+                                    <input class="toggle-checkbox" type="checkbox"/>
+                                        <div class="toggle-switch"></div>
+                                </label>
+                                 </div>
+                            </div>
+                            <!--End Information Row-->
+
+
+
+
+                             <!--Start Information Row-->
+                            <div class="box p-20 flex align-center">
+                                <h4 class="c-grey fs-15 w-full">Job Information</h4>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Title: </span>
+                                    <span>Full Stack Developer</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Programming Language: </span>
+                                    <span>Python</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Years Of Experience: </span>
+                                    <span>15+</span>
+                                </div>
+
+
+                                 <div class="fs-14">
+                                     <label>
+                                    <input class="toggle-checkbox" type="checkbox" checked />
+                                        <div class="toggle-switch"></div>
+                                </label>
+                                 </div>
+                            </div>
+                            <!--End Information Row-->
+
+
+
+
+                             <!--Start Information Row-->
+                            <div class="box p-20 flex align-center">
+                                <h4 class="c-grey fs-15 w-full">Billing Information</h4>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Payment Method</span>
+                                    <span>Paypal</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Email: </span>
+                                    <span>email@website.com</span>
+                                </div>
+
+                                <div class="fs-14">
+                                    <span class="c-grey">Subscription: </span>
+                                    <span>Monthly</span>
+                                </div>
+
+
+                                 <div class="fs-14">
+                                     <label>
+                                    <input class="toggle-checkbox" type="checkbox" />
+                                        <div class="toggle-switch"></div>
+                                </label>
+                                 </div>
+                            </div>
+                            <!--End Information Row-->
+                        </div>
+
+                        <!--Start Skills-->
+
+
+
+                    </div>
+
+                    <!--End Overview-->
+
+                    <!--Start Other Data-->
+                    <div class="other-data flex gap-20 mt-20">
+                        <div class="skills bg-white rad-10 p-20">
+                             <h2 class="mb-10">My Skills</h2>
+                            <p class="c-grey mb-20 fs-15">Complete Skills List</p>
+                            <ul class="txt-c-mobile">
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">HTML</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Pugjs</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">HAML</span>
+                                </li>
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">CSS</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">SASS</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Stylus</span>
+                                </li>
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">JavaScript</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">TypeScript</span>
+                                </li>
+
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Vuejs</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Reactjs</span>
+                                </li>
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Jest</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Jasmine</span>
+                                </li>
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">PHP</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Laravel</span>
+                                </li>
+
+                                <li>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Python</span>
+                                    <span class="bg-eee btn-shape rad-6 fs-14">Django</span>
+                                </li>
+
+                            </ul>
+                        </div>
+
+
+                        <div class="activities bg-white rad-10 p-20">
+                             <h2 class="mb-10">Latest Activities</h2>
+                            <p class="c-grey mb-20 fs-15">Latest Activities Done By The User</p>
+
+                            <div class="activity flex align-center txt-c-mobile">
+                                <img src="images/activity-01.png" alt="">
+                                <div class="info">
+                                    <span class="block mb-10">Store</span>   
+                                    <span class="c-grey">Bought The Mastering Python Course</span>
+                                </div>
+                                <div class="date">
+                                    <span class="block mb-10">18:10</span>
+                                    <span class="c-grey">Yesterday</span>
+                                </div>
+                            </div>
+
+
+
+                            <div class="activity flex align-center txt-c-mobile">
+                                <img src="images/activity-02.png" alt="">
+                                <div class="info">
+                                    <span class="block mb-10">Academy</span>   
+                                    <span class="c-grey">Got The PHP Certificate</span>
+                                </div>
+                                <div class="date">
+                                    <span class="block mb-10">16:05</span>
+                                    <span class="c-grey">Yesterday</span>
+                                </div>
+                            </div>
+
+
+
+                            <div class="activity flex align-center txt-c-mobile">
+                                <img src="images/activity-03.png" alt="">
+                                <div class="info">
+                                    <span class="block mb-10">Badges</span>   
+                                    <span class="c-grey">Unlocked The 10 Skills Badge</span>
+                                </div>
+                                <div class="date">
+                                    <span class="block mb-10">20:10</span>
+                                    <span class="c-grey">Yesterday</span>
+                                </div>
+                            </div>
+
+
+
+                            <div class="activity flex align-center txt-c-mobile">
+                                <img src="images/activity-01.png" alt="">
+                                <div class="info">
+                                    <span class="block mb-10">Store</span>   
+                                    <span class="c-grey">Bought The Typescript Course</span>
+                                </div>
+                                <div class="date">
+                                    <span class="block mb-10">5:10</span>
+                                    <span class="c-grey">Yesterday</span>
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+
+                    </div>
+                    <!--End Other Data-->
+                </div>
+            </div>
+        </div>
+</body>
+</html>
